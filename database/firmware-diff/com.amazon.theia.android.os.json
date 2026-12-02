@@ -43,5 +43,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/1/e76a3fdc-b5a1-4788-a093-3527795132b7/update-theia-diff-PS75751.7809N_7809_0036811211140-to-PS75751_user_7856_0037146767492.bin",
         "versionCode": "37146767492",
         "versionName": "Fire OS 7575.1 (PS75751/7856)"
+    },
+    {
+        "fromVersionCode": "36274154116",
+        "md5": "9d3211107032aa03b04041226960635d",
+        "status": 200,
+        "uploaded": "2026-12-01",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/1/af5a29aa-5b2d-43ac-90ba-0579cd603d16/update-theia-diff-PS75741.7082N_7082_0036274154116-to-PS75751_user_7856_0037146767492.bin",
+        "versionCode": "37146767492",
+        "versionName": "Fire OS 7575.1 (PS75751/7856)"
     }
 ]

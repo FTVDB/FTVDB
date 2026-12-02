@@ -22,5 +22,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_paperwhite_2026_5.20.3.bin",
         "versionCode": "4977900081",
         "versionName": "5.20.3"
+    },
+    {
+        "md5": "1afa4986958406154a45c2ea37f7379b",
+        "status": 200,
+        "uploaded": "2026-12-01",
+        "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_paperwhite_signature_2026_5.20.3.bin",
+        "versionCode": "4977900081",
+        "versionName": "5.20.3"
     }
 ]

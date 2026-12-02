@@ -254,5 +254,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_11th_2024_5.20.2.0.1.bin",
         "versionCode": "4954990004",
         "versionName": "5.20.2.0.1"
+    },
+    {
+        "md5": "18cf598cbe00eddffd28cc5f700a9dd9",
+        "status": 200,
+        "uploaded": "2026-12-01",
+        "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_11th_2024_5.20.3.bin",
+        "versionCode": "4978000081",
+        "versionName": "5.20.3"
     }
 ]

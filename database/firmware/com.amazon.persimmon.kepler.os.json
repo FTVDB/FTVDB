@@ -46,5 +46,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/12/fc8f6990-1f38-41fa-a0b9-9c6350393c77/amzn-image-swupdate-persimmon.swu",
         "versionCode": "7202000019720",
         "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/197)"
+    },
+    {
+        "md5": "5733208a8fbf999f2e864c4f70044932",
+        "status": 200,
+        "uploaded": "2026-11-30",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/30/85fa7c23-e94b-4f37-aaa3-a89f920cd79c/amzn-image-swupdate-persimmon.swu",
+        "versionCode": "7202000023620",
+        "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/236)"
     }
 ]

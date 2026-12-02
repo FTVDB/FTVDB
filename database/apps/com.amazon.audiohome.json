@@ -268,5 +268,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/24/5b0ad53d-7fac-499d-a0b1-67050f7818d4/app-multimodal-armeabi-v7a-release-prod-signed-213221111.apk",
         "versionCode": "213221111",
         "versionName": "2.132211.1.1.n"
+    },
+    {
+        "md5": "4574668f118791390957dd0667960203",
+        "status": 200,
+        "uploaded": "2026-11-28",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/28/2189a430-2ce6-43f1-9cf6-868575936a8b/app-multimodal-armeabi-v7a-release-prod-signed-213505011.apk",
+        "versionCode": "213505011",
+        "versionName": "2.135050.1.1.n"
     }
 ]

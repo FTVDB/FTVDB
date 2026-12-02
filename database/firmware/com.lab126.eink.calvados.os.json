@@ -134,5 +134,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_scribe_colorsoft_1st_generation_5.20.2.0.1.bin",
         "versionCode": "4954920004",
         "versionName": "5.20.2.0.1"
+    },
+    {
+        "md5": "12498cfa6f2541b7e73ae3051d0584ca",
+        "status": 200,
+        "uploaded": "2026-12-01",
+        "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_scribe_colorsoft_1st_generation_5.20.3.bin",
+        "versionCode": "4977890081",
+        "versionName": "5.20.3"
     }
 ]

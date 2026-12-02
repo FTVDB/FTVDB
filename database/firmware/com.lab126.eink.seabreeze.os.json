@@ -214,5 +214,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_colorsoft_5.20.2.0.1.bin",
         "versionCode": "4954980004",
         "versionName": "5.20.2.0.1"
+    },
+    {
+        "md5": "8ff293b73fde02a02bcef46936e1759a",
+        "status": 200,
+        "uploaded": "2026-12-01",
+        "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_colorsoft_5.20.3.bin",
+        "versionCode": "4977970081",
+        "versionName": "5.20.3"
     }
 ]

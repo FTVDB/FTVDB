@@ -166,5 +166,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/10/28/2e6a0879-50bb-472b-9922-c5e445c81f1f/update-kindle-almond-bt-PS7717_user_5746_0036408029828.bin",
         "versionCode": "36408029828",
         "versionName": "Fire OS 7.7.1.7 (PS7717/5746)"
+    },
+    {
+        "md5": "50dc31fb02fd670bb23ed5eb3ab111b3",
+        "status": 200,
+        "uploaded": "2026-11-13",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/13/f5475366-144c-44df-8e52-6fe75f10a79e/update-kindle-almond-bt-PS7718_user_5826_0036609376900.bin",
+        "versionCode": "36609376900",
+        "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
     }
 ]

@@ -182,5 +182,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/12/473d6ded-76f2-4a0f-b0dc-de93f7ba8aef/update-kindle-checkers-NS65751_user_8851_0013524702084.bin",
         "versionCode": "13524702084",
         "versionName": "Fire OS 6575.1 (NS65751/8851)"
+    },
+    {
+        "md5": "d023dc344a49ca6bc7f36aaaa3c9b8b5",
+        "status": 200,
+        "uploaded": "2026-11-27",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/27/2ce926d2-96ab-474b-b218-ca0555a7cced/update-kindle-checkers-NS65751_user_8890_0013759593092.bin",
+        "versionCode": "13759593092",
+        "versionName": "Fire OS 6575.1 (NS65751/8890)"
     }
 ]

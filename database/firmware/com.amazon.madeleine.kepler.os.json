@@ -46,5 +46,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/12/f9a49792-33fd-4f7c-b636-e07c323fc0c6/amzn-image-swupdate-madeleine.swu",
         "versionCode": "7202000019720",
         "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/197)"
+    },
+    {
+        "md5": "a89923db40720fafd0033270e72bc83e",
+        "status": 200,
+        "uploaded": "2026-11-27",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/27/ba89383e-b340-4107-83d0-5ee7ea63a108/amzn-image-swupdate-madeleine.swu",
+        "versionCode": "7202000023620",
+        "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/236)"
     }
 ]

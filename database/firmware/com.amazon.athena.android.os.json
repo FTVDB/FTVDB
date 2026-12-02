@@ -230,5 +230,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/3/b4e42e5c-7097-485e-95be-3691f10d1096/update-kindle-athena-PS75751_user_7809_0036811211140.bin",
         "versionCode": "36811211140",
         "versionName": "Fire OS 7575.1 (PS75751/7809)"
+    },
+    {
+        "md5": "ebe87e053e6d256c7a015b592d29243d",
+        "status": 200,
+        "uploaded": "2026-11-27",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/27/1bd08ee6-1232-45fc-bb02-0cdfec10ae34/update-kindle-athena-PS75751_user_7855_0037146767236.bin",
+        "versionCode": "37146767236",
+        "versionName": "Fire OS 7575.1 (PS75751/7855)"
     }
 ]

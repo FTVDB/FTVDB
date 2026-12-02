@@ -46,5 +46,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/12/56bab864-81fc-4dab-9c23-70d2a5151217/amzn-image-swupdate-electra.swu",
         "versionCode": "7202000019720",
         "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/197)"
+    },
+    {
+        "md5": "378568a29b9029a574eabb0067f6fe73",
+        "status": 200,
+        "uploaded": "2026-11-27",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/27/2aa42260-b505-460a-bc51-6ffe0e06951b/amzn-image-swupdate-electra.swu",
+        "versionCode": "7202000023620",
+        "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/236)"
     }
 ]

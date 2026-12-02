@@ -366,5 +366,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_scribe_5.20.2.0.1.bin",
         "versionCode": "4954900004",
         "versionName": "5.20.2.0.1"
+    },
+    {
+        "md5": "6f8ee395f8e0218ea5269da272f3a95a",
+        "status": 200,
+        "uploaded": "2026-12-01",
+        "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_scribe_5.20.3.bin",
+        "versionCode": "4977930081",
+        "versionName": "5.20.3"
     }
 ]

@@ -106,5 +106,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/30/6afe1a35-f84a-40b8-aa54-6ca0bb2c5819/STASH_COLLISION_update-crown-diff-NS65741_8151_0013222532996-to-NS65751_user_8890_0013759593092.bin",
         "versionCode": "13759593092",
         "versionName": "Fire OS 6575.1 (NS65751/8890)"
+    },
+    {
+        "fromVersionCode": "13524702084",
+        "md5": "b76a363f712d6aea15d9bfdb77d08a08",
+        "status": 200,
+        "uploaded": "2026-11-30",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/30/01dfc0dc-c47d-43fa-8205-fbcf2e0ec55d/update-crown-diff-NS65751_8851_0013524702084-to-NS65751_user_8890_0013759593092.bin",
+        "versionCode": "13759593092",
+        "versionName": "Fire OS 6575.1 (NS65751/8890)"
     }
 ]

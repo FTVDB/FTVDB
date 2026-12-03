@@ -8,6 +8,14 @@
         "versionName": "Fire OS 6.5.2.9 (NS6529/1895)"
     },
     {
+        "md5": "10194868e4b9fea9f120abf63328f5e2",
+        "status": 200,
+        "uploaded": "2020-10-13",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/c393a893ed2fd3de64647aa037b36863/update-kindle-donut-NS6541_user_2966_0004262172292.bin",
+        "versionCode": "4262172292",
+        "versionName": "Fire OS 6.5.4.1 (NS6541/2966)"
+    },
+    {
         "md5": "c9c375e16cb2c6cad3ac6a00a5dbbe68",
         "status": 200,
         "uploaded": "2023-05-24",

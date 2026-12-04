@@ -46,5 +46,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/12/e92497b2-328d-40dc-85d5-8d957ef9ed35/amzn-image-swupdate-baklava.swu",
         "versionCode": "7202000019720",
         "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/197)"
+    },
+    {
+        "md5": "8e949c9e3def7d22f6e78231012d0853",
+        "status": 200,
+        "uploaded": "2026-12-03",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/3/70f565b7-a5ff-4514-a990-ea9b34acc08e/amzn-image-swupdate-baklava.swu",
+        "versionCode": "7202000024620",
+        "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/246)"
     }
 ]

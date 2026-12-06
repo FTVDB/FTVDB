@@ -172,5 +172,14 @@
         "url": "",
         "versionCode": "16488010",
         "versionName": "1.0.70735.0_16488010"
+    },
+    {
+        "md5": "7bf891bc919d761479d1c729b567b09a",
+        "optout": 1,
+        "status": 200,
+        "uploaded": "2026-11-13",
+        "url": "",
+        "versionCode": "16527610",
+        "versionName": "1.0.74277.0_16527610"
     }
 ]

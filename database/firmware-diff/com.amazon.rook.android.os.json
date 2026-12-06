@@ -27,6 +27,15 @@
         "versionName": "Fire OS 5.5.5.3 (679758120)"
     },
     {
+        "fromVersionCode": "680766420",
+        "md5": "5e65107951f11b7a182109d2d21a480d",
+        "status": 200,
+        "uploaded": "2022-10-27",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/f0266f6e08e63c325aaa82d1aa13a44b/update-rook_rook-680766420-to-680766520.bin",
+        "versionCode": "680766520",
+        "versionName": "Fire OS 5.5.5.4 (680766520)"
+    },
+    {
         "fromVersionCode": "680766520",
         "md5": "1d202dee4cde92cf43b281c19a594532",
         "status": 200,

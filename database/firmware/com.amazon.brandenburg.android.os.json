@@ -169,5 +169,14 @@
         "url": "",
         "versionCode": "36408029828",
         "versionName": "Fire OS 7.7.1.7 (PS7717/5746)"
+    },
+    {
+        "md5": "5d4e46787fe7a6b0c51d3be37b609c9d",
+        "optout": 1,
+        "status": 200,
+        "uploaded": "2026-11-13",
+        "url": "",
+        "versionCode": "36609376900",
+        "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
     }
 ]

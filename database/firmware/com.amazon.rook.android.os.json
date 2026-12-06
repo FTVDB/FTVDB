@@ -32,6 +32,14 @@
         "versionName": "Fire OS 5.5.5.3 (679758120)"
     },
     {
+        "md5": "47b65b7e4618592b51b63f8d4ebb5f46",
+        "status": 200,
+        "uploaded": "2022-11-08",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/6369b742a629a9afcd0bc855f75fc7a2/update-kindle-rook-304.6.8.0_user_680767520.bin",
+        "versionCode": "680767520",
+        "versionName": "Fire OS 5.5.5.4 (680767520)"
+    },
+    {
         "md5": "6000027b2cbbb7e09ec9b35f0d8277c6",
         "status": 200,
         "uploaded": "2025-08-05",

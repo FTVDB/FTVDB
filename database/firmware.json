@@ -272,6 +272,13 @@
             "Kindle Fire HD 8.9 - 2nd Gen (2012)"
         ]
     },
+    "com.amazon.juliana.android.os": {
+        "category": "",
+        "model": "",
+        "title": [
+            "com.amazon.juliana.android.os"
+        ]
+    },
     "com.amazon.kara.android.os": {
         "category": "firetv",
         "model": "AFTKA",

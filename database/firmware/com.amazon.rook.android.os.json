@@ -1,5 +1,13 @@
 [
     {
+        "md5": "f7fff09bbeb1965a610251b81478113f",
+        "status": 200,
+        "uploaded": "2019-08-08",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/8b8e225488f008013eb0a0f6acfdd1ae/update-kindle-rook-304.6.4.1_user_641575420.bin",
+        "versionCode": "641575420",
+        "versionName": "Fire OS 5.5.3.1 (641575420)"
+    },
+    {
         "md5": "17a29856331063df1ff22674001d083f",
         "status": 200,
         "uploaded": "2019-10-03",

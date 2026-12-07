@@ -702,5 +702,13 @@
         "url": "",
         "versionCode": "1412504010",
         "versionName": "138.22.4.0.7204.244.30"
+    },
+    {
+        "md5": "f6b8227ca8b744b59641dda55f41a2ee",
+        "status": 200,
+        "uploaded": "2026-12-04",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/4/b0707cf2-6882-4950-8dad-2494362f8118/1796374360385-signed_slate_fire_tv_v156_4_1_arm.apk",
+        "versionCode": "1564501010",
+        "versionName": "156.4.1.0.8078.114.30"
     }
 ]

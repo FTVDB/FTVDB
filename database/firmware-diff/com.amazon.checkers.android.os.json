@@ -79,5 +79,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/30/1ef86e25-6460-47b9-a5d8-3b3fa4dd37e0/update-checkers-diff-NS65741_8151_0013222532996-to-NS65751_user_8890_0013759593092.bin",
         "versionCode": "13759593092",
         "versionName": "Fire OS 6575.1 (NS65751/8890)"
+    },
+    {
+        "fromVersionCode": "13759593092",
+        "md5": "c7ed141901dcb36d3de45bf3be98ee0d",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/9c785d74-29e8-4985-a18e-60b528fcfcde/update-checkers-diff-NS65751_8890_0013759593092-to-NS65751_user_8892_0013759593604.bin",
+        "versionCode": "13759593604",
+        "versionName": "Fire OS 6575.1 (NS65751/8892)"
     }
 ]

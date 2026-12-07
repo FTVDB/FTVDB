@@ -62,5 +62,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/27/7af4f8a3-34ea-41c4-9c9c-bd56d4fd0c09/update-kindle-hoya_ftv-PS75751_user_7855_0037146767236.bin",
         "versionCode": "37146767236",
         "versionName": "Fire OS 7575.1 (PS75751/7855)"
+    },
+    {
+        "md5": "1ac38cd44d0e97fd634d0f7452652ad9",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/fe3d53e7-dffb-4437-b75d-3b04c2964e17/update-kindle-hoya_ftv-PS75751_user_7860_0037146768516.bin",
+        "versionCode": "37146768516",
+        "versionName": "Fire OS 7575.1 (PS75751/7860)"
     }
 ]

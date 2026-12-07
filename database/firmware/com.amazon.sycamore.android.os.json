@@ -46,5 +46,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/27/ba8ccc87-c8ef-4c10-bd8c-b39f4f764119/update-kindle-sycamore-PS75751_user_7855_0037146767236.bin",
         "versionCode": "37146767236",
         "versionName": "Fire OS 7575.1 (PS75751/7855)"
+    },
+    {
+        "md5": "142abfec384a552417c8bccf7e861c45",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/d80adba0-d3ec-4227-804e-6a53ef1576c1/update-kindle-sycamore-PS75751_user_7860_0037146768516.bin",
+        "versionCode": "37146768516",
+        "versionName": "Fire OS 7575.1 (PS75751/7860)"
     }
 ]

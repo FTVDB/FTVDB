@@ -61,5 +61,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/1/9c91fbab-2a5d-4f79-a447-1667f00571d9/update-cypress-diff-PS75741.7082N_7082_0036274154116-to-PS75751_user_7855_0037146767236.bin",
         "versionCode": "37146767236",
         "versionName": "Fire OS 7575.1 (PS75751/7855)"
+    },
+    {
+        "fromVersionCode": "37146767236",
+        "md5": "4f22a9dc995a363a20c53b2c522294b4",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/3bab2e7b-b2c1-42c1-9ecf-54ebf5c1cfd8/update-cypress-diff-PS75751.7855N_7855_0037146767236-to-PS75751_user_7860_0037146768516.bin",
+        "versionCode": "37146768516",
+        "versionName": "Fire OS 7575.1 (PS75751/7860)"
     }
 ]

@@ -190,5 +190,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/27/dd2a1436-49b9-4245-9142-99aeb01c6b2f/update-kindle-crown-NS65751_user_8890_0013759593092.bin",
         "versionCode": "13759593092",
         "versionName": "Fire OS 6575.1 (NS65751/8890)"
+    },
+    {
+        "md5": "897992318634a2f41c4ed498ba09b9f2",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/c2a687da-7287-459e-99c0-acfe32bce131/update-kindle-crown-NS65751_user_8892_0013759593604.bin",
+        "versionCode": "13759593604",
+        "versionName": "Fire OS 6575.1 (NS65751/8892)"
     }
 ]

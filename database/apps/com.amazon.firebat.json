@@ -1844,5 +1844,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/12/38bfe524-e091-4002-9dbf-b16bf6aa2dde/1794519817080-Signed_Firebat-pyro-release_325001810.apk",
         "versionCode": "325001810",
         "versionName": "PVFTV-325.0018-L"
+    },
+    {
+        "md5": "e2e0e588a0ffa8658ef4ca325c915583",
+        "status": 200,
+        "uploaded": "2026-11-30",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/30/e59ca3a8-b1cd-43b3-bedd-90ba02e51497/1796071429284-Signed_Firebat-pyro-release_325002310.apk",
+        "versionCode": "325002310",
+        "versionName": "PVFTV-325.0023-L"
     }
 ]

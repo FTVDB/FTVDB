@@ -244,6 +244,13 @@
             "Fire TV Cube - 3rd Gen (2022)"
         ]
     },
+    "com.amazon.ginza.android.os": {
+        "category": "",
+        "model": "",
+        "title": [
+            "com.amazon.ginza.android.os"
+        ]
+    },
     "com.amazon.giza.android.os": {
         "category": "firetablet",
         "model": "KFGIWI",

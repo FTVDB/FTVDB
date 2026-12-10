@@ -25,5 +25,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/6/16/fd491b9c-f687-4f8f-95ae-a3a5acc890e5/update-cheyne-ct-diff-PS7714.5503N_5503_0035602661252-to-PS7714_user_5506_0035602662020.bin",
         "versionCode": "35602662020",
         "versionName": "Fire OS 7.7.1.4 (PS7714/5506)"
+    },
+    {
+        "fromVersionCode": "35602661252",
+        "md5": "82e493ef651a44ecd56837c45a73999b",
+        "status": 200,
+        "uploaded": "2026-11-13",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/13/59b54876-ed4a-4883-8884-575c5d682a82/update-cheyne-ct-diff-PS7714.5503N_5503_0035602661252-to-PS7718_user_5826_0036609376900.bin",
+        "versionCode": "36609376900",
+        "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
     }
 ]

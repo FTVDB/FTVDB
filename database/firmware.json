@@ -118,6 +118,13 @@
             "Echo Dot with Clock - 5th Gen (2022)"
         ]
     },
+    "com.amazon.cheyne.android.os": {
+        "category": "firetv",
+        "model": "",
+        "title": [
+            "Fire TV 2 - Series (2024)"
+        ]
+    },
     "com.amazon.churro.android.os": {
         "category": "echo",
         "model": "AEOCO",

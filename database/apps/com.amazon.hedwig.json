@@ -335,5 +335,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/10/29/19960385-539d-4e56-bf13-a91be8be9e24/1793249953313-signed_HedwigNews-release-r21-hf2.apk",
         "versionCode": "13020310",
         "versionName": "2.0.2743.0_13020310"
+    },
+    {
+        "md5": "6a91c9b182ff94e27d707cfb6696e8bb",
+        "status": 200,
+        "uploaded": "2026-11-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/29/d31daf64-43af-4c15-bc7e-cf829a9db634/1795979409448-signed_HedwigNews-release-r22-v5.apk",
+        "versionCode": "13027810",
+        "versionName": "2.0.3077.0_13027810"
     }
 ]

@@ -695,6 +695,14 @@
         "versionName": "118.39.1.5993.155.40"
     },
     {
+        "md5": "208ad0a9a8ec19cf652b67c71b0f4c83",
+        "status": 200,
+        "uploaded": "2026-12-02",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/2/dbdfe64b-b1cf-4bcc-84b7-eef9df890c80/1796242813793-signed_slate_echo_v138_22_1_arm.apk",
+        "versionCode": "1412001040",
+        "versionName": "138.22.1.0.7204.244.40"
+    },
+    {
         "md5": "f458edbafa14289956073d8fb5bae04b",
         "optout": 1,
         "status": 200,

@@ -1,5 +1,14 @@
 [
     {
+        "fromVersionCode": "605485220",
+        "md5": "fec5f9070679fe5a08e084ad999924e5",
+        "status": 200,
+        "uploaded": "2018-08-16",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/51410d3100e2e19d0a049f8fa2f504d9/update-giza_full_giza-605485220-to-612496620.bin",
+        "versionCode": "612496620",
+        "versionName": "Fire OS 5.3.6.3 (612496620)"
+    },
+    {
         "fromVersionCode": "595457220",
         "md5": "0054e13144009d61a60d9600f996bfb5",
         "status": 200,

@@ -56,6 +56,14 @@
         "versionName": "Fire OS 5.3.6.0 (595457020)"
     },
     {
+        "md5": "1deaf8b09b72cf5adc641877ffd5fbd1",
+        "status": 200,
+        "uploaded": "2018-09-20",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/18641f9a3c68c288f02181e96ec0a559/update-kindle-full_giza-49.5.9.5_user_595457220.bin",
+        "versionCode": "595457220",
+        "versionName": "Fire OS 5.3.6.0 (595457220)"
+    },
+    {
         "md5": "55cd074ce8079ac1badf55b7df89a820",
         "status": 200,
         "uploaded": "2018-11-13",

@@ -1,0 +1,20 @@
+[
+    {
+        "fromVersionCode": "563231720",
+        "md5": "d46547d2fb8eb36e6f9c7502586574c4",
+        "status": 200,
+        "uploaded": "2018-09-20",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/fbf991429e2507580d1a9aa56dae1899/update-giza_full_giza-563231720-to-570208520.bin",
+        "versionCode": "570208520",
+        "versionName": "Fire OS 5.3.3.0 (570208520)"
+    },
+    {
+        "fromVersionCode": "626533320",
+        "md5": "dd756fb3334deca586e0038048262013",
+        "status": 200,
+        "uploaded": "2019-12-13",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/f4a32d8013f7231b37088bc77a968351/update-giza_full_giza-626533320-to-626536720.bin",
+        "versionCode": "626536720",
+        "versionName": "Fire OS 5.3.6.4 (626536720)"
+    }
+]

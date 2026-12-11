@@ -111,6 +111,13 @@
             "Fire TV Cube - 3rd Gen (2022)"
         ]
     },
+    "com.amazon.giza.android.os": {
+        "category": "firetablet",
+        "model": "KFGIWI",
+        "title": [
+            "Fire HD 8 - 6th Gen (2016)"
+        ]
+    },
     "com.amazon.hailey.android.os": {
         "category": "firetv",
         "model": "",

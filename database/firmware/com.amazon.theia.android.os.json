@@ -62,5 +62,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/1/f2964e7d-ca05-412e-801e-aae7484de663/update-kindle-theia-PS75751_user_7856_0037146767492.bin",
         "versionCode": "37146767492",
         "versionName": "Fire OS 7575.1 (PS75751/7856)"
+    },
+    {
+        "md5": "b9b597a2aa5d4f8ee9953faf30cbde90",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/fb54d4d9-d209-438c-a5aa-9a2c01b8c8b2/update-kindle-theia-PS75751_user_7860_0037146768516.bin",
+        "versionCode": "37146768516",
+        "versionName": "Fire OS 7575.1 (PS75751/7860)"
     }
 ]

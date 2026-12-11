@@ -79,5 +79,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/1f66d93f-1930-498e-a5c6-6d4541c33704/update-sycamore-diff-PS75751.7809N_7809_0036811211140-to-PS75751_user_7860_0037146768516.bin",
         "versionCode": "37146768516",
         "versionName": "Fire OS 7575.1 (PS75751/7860)"
+    },
+    {
+        "fromVersionCode": "36274154116",
+        "md5": "8a67bd23f2cb366689a34ce62886c8d7",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/961aa231-c06f-4825-81ff-00affff1d968/update-sycamore-diff-PS75741.7082N_7082_0036274154116-to-PS75751_user_7860_0037146768516.bin",
+        "versionCode": "37146768516",
+        "versionName": "Fire OS 7575.1 (PS75751/7860)"
     }
 ]

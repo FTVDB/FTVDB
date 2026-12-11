@@ -326,5 +326,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/3/23/9eb394a9-f384-4afe-a93d-f87c4cf85d1d/update-kindle-mantis-NS6711_user_5908_0011644900484.bin",
         "versionCode": "11644900484",
         "versionName": "Fire OS 6.7.1.1 (NS6711/5908)"
+    },
+    {
+        "md5": "3e1593e06eaa13429842730cf2632e99",
+        "status": 200,
+        "uploaded": "2026-12-03",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/3/b500c86b-fe2d-4e86-ae29-40aadadff899/update-kindle-mantis-NS6711_user_5920_0011644903556.bin",
+        "versionCode": "11644903556",
+        "versionName": "Fire OS 6.7.1.1 (NS6711/5920)"
     }
 ]

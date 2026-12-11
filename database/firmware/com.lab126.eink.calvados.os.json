@@ -142,5 +142,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_scribe_colorsoft_1st_generation_5.20.3.bin",
         "versionCode": "4977890081",
         "versionName": "5.20.3"
+    },
+    {
+        "md5": "d0c3242754061341d3f34c7770b40846",
+        "status": 200,
+        "uploaded": "2026-12-09",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/9/3327a5e0-8f5b-4232-b6c6-e9638f25bfa2/update-J20030001-platcs8_calvados-001-fwo_4993400001.bin",
+        "versionCode": "4993400001",
+        "versionName": "5.20.3.0.1"
     }
 ]

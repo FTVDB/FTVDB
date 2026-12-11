@@ -90,6 +90,15 @@
         "versionName": "Fire OS 5.3.6.0 (595457220)"
     },
     {
+        "fromVersionCode": "612496620",
+        "md5": "c1f889e5721ac629c453609ae1331be3",
+        "status": 200,
+        "uploaded": "2019-02-20",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/fe77a8d62fe3bb9872ac0582322c5388/update-giza_full_giza-612496620-to-626533320.bin",
+        "versionCode": "626533320",
+        "versionName": "Fire OS 5.3.6.4 (626533320)"
+    },
+    {
         "fromVersionCode": "626533320",
         "md5": "dd756fb3334deca586e0038048262013",
         "status": 200,

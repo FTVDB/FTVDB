@@ -150,5 +150,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/9/c945c028-0cf9-404f-a8df-64130fe9ddf2/update-J20030001-platpa6_paloma-002-fwo_4993390002.bin",
         "versionCode": "4993390002",
         "versionName": "5.20.3.0.1"
+    },
+    {
+        "md5": "9de448525e59636966e70107559f504f",
+        "status": 200,
+        "uploaded": "2026-12-10",
+        "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_scribe_3rd_generation_5.20.3.0.1.bin",
+        "versionCode": "4993390002",
+        "versionName": "5.20.3.0.1"
     }
 ]

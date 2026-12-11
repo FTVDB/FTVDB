@@ -126,6 +126,15 @@
         "versionName": "Fire OS 6575.1 (NS65751/8892)"
     },
     {
+        "fromVersionCode": "13524702084",
+        "md5": "e8a9d5d5d72a87e3eedf004aa17b826b",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/c1e264ae-d15a-4ccc-a9c3-6dd83dce37ca/update-crown-diff-NS65751_8851_0013524702084-to-NS65751_user_8892_0013759593604.bin",
+        "versionCode": "13759593604",
+        "versionName": "Fire OS 6575.1 (NS65751/8892)"
+    },
+    {
         "fromVersionCode": "13222532996",
         "md5": "fbf8f0141fe55c36874d63e41775eefb",
         "status": 200,

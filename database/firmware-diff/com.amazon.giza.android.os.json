@@ -9,6 +9,24 @@
         "versionName": "Fire OS 5.3.3.0 (570208520)"
     },
     {
+        "fromVersionCode": "579225620",
+        "md5": "017c1999b9adc7f27654d5b22cc0249b",
+        "status": 200,
+        "uploaded": "2018-09-20",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/76f0ea3f3dd5c350ae10091bdbf1a8f4/update-giza_full_giza-579225620-to-579279320.bin",
+        "versionCode": "579279320",
+        "versionName": "Fire OS 5.3.4.0 (579279320)"
+    },
+    {
+        "fromVersionCode": "554206920",
+        "md5": "09c88f5702813c7ab88170385fc65ad8",
+        "status": 200,
+        "uploaded": "2018-09-20",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/75e8342bf5b661b3df7caa2f64dc6208/update-giza_full_giza-554206920-to-560177220.bin",
+        "versionCode": "560177220",
+        "versionName": "Fire OS 5.3.2.0 (560177220)"
+    },
+    {
         "fromVersionCode": "626533320",
         "md5": "dd756fb3334deca586e0038048262013",
         "status": 200,

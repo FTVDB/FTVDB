@@ -262,5 +262,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_11th_2024_5.20.3.bin",
         "versionCode": "4978000081",
         "versionName": "5.20.3"
+    },
+    {
+        "md5": "ece34614738c09438cab74597904289b",
+        "status": 200,
+        "uploaded": "2026-12-11",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/265bc1b8-5ceb-440c-8bcc-afe5217f1804/update-J20030001-bellatrix_rossini-002-fwo_4995990002.bin",
+        "versionCode": "4995990002",
+        "versionName": "5.20.3.0.1"
     }
 ]

@@ -222,5 +222,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_colorsoft_5.20.3.bin",
         "versionCode": "4977970081",
         "versionName": "5.20.3"
+    },
+    {
+        "md5": "85dc770c24ff29c7c08e90078ef273ab",
+        "status": 200,
+        "uploaded": "2026-12-11",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/7a23b334-3d2e-4f3f-8857-5280673a4874/update-J20030001-bellatrix4_seabreeze-002-fwo_4995980002.bin",
+        "versionCode": "4995980002",
+        "versionName": "5.20.3.0.1"
     }
 ]

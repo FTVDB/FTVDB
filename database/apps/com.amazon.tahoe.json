@@ -258,5 +258,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/2/3a4c58b7-bb0b-4bbb-90da-7d0aae1b7c34/signed_FreeTimeFTVApp-release-VN-3.55_Build-1.0.234808.0.16610-VC-355000410.apk",
         "versionCode": "355000410",
         "versionName": "FreeTimeFTVApp_v3.55_Build-1.0.234808.0.16610"
+    },
+    {
+        "md5": "56e1c44f6d1761a9278fc9ff7aacf81a",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/6d58b985-68ae-4d6f-8675-8bbcfaa6b1b8/signed_FreeTimeFTVApp-release-VN-3.57_Build-1.0.236163.0.16636-VC-357000210.apk",
+        "versionCode": "357000210",
+        "versionName": "FreeTimeFTVApp_v3.57_Build-1.0.236163.0.16636"
     }
 ]

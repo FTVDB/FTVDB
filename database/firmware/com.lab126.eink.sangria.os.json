@@ -238,5 +238,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_all_new_paperwhite_12th_5.20.3.bin",
         "versionCode": "4977980081",
         "versionName": "5.20.3"
+    },
+    {
+        "md5": "bbcedb635489a4d076bf56662558f779",
+        "status": 200,
+        "uploaded": "2026-12-11",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/36af01f9-85ac-4a9d-ab9d-9f41123b877b/update-J20030001-bellatrix4_sangria-002-fwo_4995960002.bin",
+        "versionCode": "4995960002",
+        "versionName": "5.20.3.0.1"
     }
 ]

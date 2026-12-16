@@ -38,5 +38,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_2026_5.20.3.bin",
         "versionCode": "4977990081",
         "versionName": "5.20.3"
+    },
+    {
+        "md5": "0aa7d3c038bfbd87ac45979e9c9bc5d3",
+        "status": 200,
+        "uploaded": "2026-12-11",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/35616325-396f-4a40-874d-a4549ae6df70/update-J20030001-platpo8_prosecco-002-fwo_4995950002.bin",
+        "versionCode": "4995950002",
+        "versionName": "5.20.3.0.1"
     }
 ]

@@ -374,5 +374,13 @@
         "url": "https://s3.amazonaws.com/firmwaredownloads/update_kindle_scribe_5.20.3.bin",
         "versionCode": "4977930081",
         "versionName": "5.20.3"
+    },
+    {
+        "md5": "65bad8f3b04aefac62bdb2b8b949d2b0",
+        "status": 200,
+        "uploaded": "2026-12-11",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/4e0da090-56ec-4292-b089-f21b62f8d76a/update-J20030001-bellatrix3_barolo-002-fwo_4995930002.bin",
+        "versionCode": "4995930002",
+        "versionName": "5.20.3.0.1"
     }
 ]

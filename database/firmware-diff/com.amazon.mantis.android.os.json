@@ -315,6 +315,15 @@
         "versionName": "Fire OS 6.7.1.1 (NS6711/5908)"
     },
     {
+        "fromVersionCode": "11577760388",
+        "md5": "7757c8d36cb1a13bb740b4984e70d861",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/5c36ef47-bcd5-46c8-b2a9-a3f4a79fc430/update-mantis-diff-NS6710_5786_0011577760388-to-NS6711_user_5920_0011644903556.bin",
+        "versionCode": "11644903556",
+        "versionName": "Fire OS 6.7.1.1 (NS6711/5920)"
+    },
+    {
         "fromVersionCode": "11644900484",
         "md5": "f220bcc9925ddda28e4090afe79fb328",
         "status": 200,

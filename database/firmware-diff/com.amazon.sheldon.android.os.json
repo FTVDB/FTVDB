@@ -351,6 +351,15 @@
         "versionName": "Fire OS 7.7.1.8 (PS7718/5828)"
     },
     {
+        "fromVersionCode": "35736900228",
+        "md5": "51709cf1dfedc2c54b859015b5f53a86",
+        "status": 200,
+        "uploaded": "2026-11-17",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/17/4382a2c3-9e10-4166-9af3-4d291094e66a/update-sheldon-diff-PS7715.5586N_5586_0035736900228-to-PS7718_user_5828_0036609377412.bin",
+        "versionCode": "36609377412",
+        "versionName": "Fire OS 7.7.1.8 (PS7718/5828)"
+    },
+    {
         "fromVersionCode": "35736899972",
         "md5": "5c63a344df0bc88b1ea16afc9631292b",
         "status": 200,

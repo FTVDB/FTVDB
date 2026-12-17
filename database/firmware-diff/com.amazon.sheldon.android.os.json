@@ -277,5 +277,23 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/17/fe22b332-1f32-41b4-9622-dee0bc6c359b/update-sheldon-diff-PS7717.5746N_5746_0036408029828-to-PS7718_user_5828_0036609377412.bin",
         "versionCode": "36609377412",
         "versionName": "Fire OS 7.7.1.8 (PS7718/5828)"
+    },
+    {
+        "fromVersionCode": "21710461828",
+        "md5": "72fd1cce03c8ec1eaf4fb8c28ddd6f27",
+        "status": 200,
+        "uploaded": "2026-11-17",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/17/f12de99e-c98d-444b-9deb-3f25dcd412f6/update-sheldon-diff-PS7242_2907_0021710461828-to-PS7718_user_5828_0036609377412.bin",
+        "versionCode": "36609377412",
+        "versionName": "Fire OS 7.7.1.8 (PS7718/5828)"
+    },
+    {
+        "fromVersionCode": "36005356164",
+        "md5": "c73e122d4a2a0cf85a3fd0cc05fd3ae3",
+        "status": 200,
+        "uploaded": "2026-11-17",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/17/da7a02c6-f0c5-45c3-9b83-ed15db2635bf/update-sheldon-diff-PS7716.5666N_5666_0036005356164-to-PS7718_user_5828_0036609377412.bin",
+        "versionCode": "36609377412",
+        "versionName": "Fire OS 7.7.1.8 (PS7718/5828)"
     }
 ]

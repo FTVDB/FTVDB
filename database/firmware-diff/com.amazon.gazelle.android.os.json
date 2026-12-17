@@ -510,6 +510,15 @@
         "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
     },
     {
+        "fromVersionCode": "35334210436",
+        "md5": "11fb6b20b5256339ec6246e80bfcacf1",
+        "status": 200,
+        "uploaded": "2026-11-13",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/13/472e7b7b-047d-4682-b387-ff0173f24fd3/update-gazelle-diff-PS7713.5443N_5443_0035334210436-to-PS7718_user_5826_0036609376900.bin",
+        "versionCode": "36609376900",
+        "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
+    },
+    {
         "fromVersionCode": "35199974276",
         "md5": "a9d98125903f90c282beea3a1f76f49c",
         "status": 200,

@@ -115,5 +115,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/18/f34d75f3-9090-4f60-b194-0661955ab2ed/update-duckie-diff-PS7717.5741N_5741_0036408028548-to-PS7718_user_5826_0036609376900.bin",
         "versionCode": "36609376900",
         "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
+    },
+    {
+        "fromVersionCode": "35736899972",
+        "md5": "871f63bc12d1d563b8d93479ebcb787b",
+        "status": 200,
+        "uploaded": "2026-11-18",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/18/abb1d43b-735e-4746-87b2-6f870f2750e5/update-duckie-diff-PS7715.5585N_5585_0035736899972-to-PS7718_user_5826_0036609376900.bin",
+        "versionCode": "36609376900",
+        "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
     }
 ]

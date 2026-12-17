@@ -64,6 +64,14 @@
         "versionName": "Fire OS 5.3.6.0 (595457320)"
     },
     {
+        "md5": "341bb1c5c8dcb1138e75c55fe1ac67ce",
+        "status": 200,
+        "uploaded": "2018-08-10",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/9cf87c0f15ff58f9464617b8c15ab333/update-kindle-full_ford-37.6.1.2_user_612496620.bin",
+        "versionCode": "612496620",
+        "versionName": "Fire OS 5.3.6.3 (612496620)"
+    },
+    {
         "md5": "005c330da30f4d936e7cc6e4796f01ed",
         "status": 200,
         "uploaded": "2018-09-19",

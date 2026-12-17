@@ -40,6 +40,14 @@
         "versionName": "Fire OS 7.3.2.2 (PS7322/2515)"
     },
     {
+        "md5": "40296346ea0c975ebdc6fa04db970fae",
+        "status": 200,
+        "uploaded": "2021-11-25",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/a22522f6eaa819124e1471237162ba9d/update-kindle-trona-PS7322_user_2519_0022247233412.bin",
+        "versionCode": "22247233412",
+        "versionName": "Fire OS 7.3.2.2 (PS7322/2519)"
+    },
+    {
         "md5": "15b44e812db796ade1052df28aa318a5",
         "status": 200,
         "uploaded": "2022-07-05",

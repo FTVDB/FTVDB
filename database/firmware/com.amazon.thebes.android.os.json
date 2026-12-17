@@ -48,6 +48,14 @@
         "versionName": "Fire OS 5.3.6.0 (595457320)"
     },
     {
+        "md5": "66e4baeac85bac63030f9407287655ed",
+        "status": 200,
+        "uploaded": "2018-08-10",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/9e71c74a8819eb301adff4ee3e423510/update-kindle-full_thebes-32.6.1.2_user_612496620.bin",
+        "versionCode": "612496620",
+        "versionName": "Fire OS 5.3.6.3 (612496620)"
+    },
+    {
         "md5": "ad3dd2e4a67e7f6b1c3d7f20e8873af8",
         "status": 200,
         "uploaded": "2018-09-19",

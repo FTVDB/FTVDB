@@ -81,6 +81,15 @@
         "versionName": "Fire OS 7575.1 (PS75751/7860)"
     },
     {
+        "fromVersionCode": "36274153604",
+        "md5": "6cd721368a91f36c676304b14c2d39e0",
+        "status": 200,
+        "uploaded": "2026-12-07",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/06b02961-57f4-468a-9cea-0c27b1d73774/update-rhodes-diff-PS75741.7080N_7080_0036274153604-to-PS75751_user_7860_0037146768516.bin",
+        "versionCode": "37146768516",
+        "versionName": "Fire OS 7575.1 (PS75751/7860)"
+    },
+    {
         "fromVersionCode": "36274154116",
         "md5": "4fbdba55e9ff9240d26c1a4a0972172e",
         "status": 200,

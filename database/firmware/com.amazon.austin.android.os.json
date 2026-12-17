@@ -160,6 +160,14 @@
         "versionName": "Fire OS 5.3.7.3 (659658220)"
     },
     {
+        "md5": "aaec3c267275a152a5ab3d74ae1021c9",
+        "status": 200,
+        "uploaded": "2022-02-19",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/40aba564ca54c91e932949af97314094/update-kindle-austin-55.6.5.9_user_659662020.bin",
+        "versionCode": "659662020",
+        "versionName": "Fire OS 5.3.7.3 (659662020)"
+    },
+    {
         "md5": "5ab74a9f7203a03fad49bc91b5aeb628",
         "status": 200,
         "uploaded": "2023-08-09",

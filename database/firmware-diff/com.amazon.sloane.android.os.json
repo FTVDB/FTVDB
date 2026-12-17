@@ -9,6 +9,15 @@
         "versionName": "Fire OS 5.0.5 (537174420)"
     },
     {
+        "fromVersionCode": "573210520",
+        "md5": "4bf8071b86eaf6d59a803507e20c0ec1",
+        "status": 200,
+        "uploaded": "2018-09-19",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/c9297b0ce903f4959740e294323c8f84/update-sloane_full_sloane-573210520-to-574262620.bin",
+        "versionCode": "574262620",
+        "versionName": "Fire OS 5.2.4.2 (574262620)"
+    },
+    {
         "fromVersionCode": "534011720",
         "md5": "ea3c0279dc65ec5f8adc8da4cd2e29ea",
         "status": 200,

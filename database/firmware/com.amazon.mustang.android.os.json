@@ -120,6 +120,14 @@
         "versionName": "Fire OS 7.3.2.2 (PS7322/2515)"
     },
     {
+        "md5": "ac3320799932a4b7edd014718c38a25e",
+        "status": 200,
+        "uploaded": "2021-11-25",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/43a567b2780c8f26701c4b182ac7fc1e/update-kindle-mustang-PS7322_user_2519_0022247233412.bin",
+        "versionCode": "22247233412",
+        "versionName": "Fire OS 7.3.2.2 (PS7322/2519)"
+    },
+    {
         "md5": "5923e2f23b9aa3a59cd1e8e6152de556",
         "status": 200,
         "uploaded": "2022-07-05",

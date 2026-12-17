@@ -208,6 +208,14 @@
         "versionName": "Fire OS 7.3.2.9 (PS7329/3838)"
     },
     {
+        "md5": "05aff5f1e3fd35046965b039b4ca3309",
+        "status": 200,
+        "uploaded": "2024-01-22",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2024/1/22/8ab349d2-e7b6-498f-8b69-6303bc8de1a0/update-kindle-mustang-PS7329_user_3842_0029294002820.bin",
+        "versionCode": "29294002820",
+        "versionName": "Fire OS 7.3.2.9 (PS7329/3842)"
+    },
+    {
         "md5": "650b9708042d8cafeb244620257df8a8",
         "status": 200,
         "uploaded": "2024-03-29",

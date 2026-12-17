@@ -135,6 +135,15 @@
         "versionName": "Fire OS 7.7.1.3 (PS7713/5462)"
     },
     {
+        "fromVersionCode": "34394701188",
+        "md5": "7a5a144deb83a1b98be9b48c1e17a60f",
+        "status": 200,
+        "uploaded": "2026-12-11",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/5971a924-fab8-47fa-9e0a-30b98824ed02/update-kara-diff-PS7708.5501N_5501_0034394701188-to-PS7713_user_5462_0035334215300.bin",
+        "versionCode": "35334215300",
+        "versionName": "Fire OS 7.7.1.3 (PS7713/5462)"
+    },
+    {
         "fromVersionCode": "33924838020",
         "md5": "e0235d1a64613bcc7c26f1cb0d1fae46",
         "status": 200,
@@ -167,6 +176,15 @@
         "status": 200,
         "uploaded": "2026-12-11",
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/d06c91c1-7746-475f-93a8-681f4e0ebb3c/update-kara-diff-PS7699.4896N_4896_0033052369028-to-PS7713_user_5462_0035334215300.bin",
+        "versionCode": "35334215300",
+        "versionName": "Fire OS 7.7.1.3 (PS7713/5462)"
+    },
+    {
+        "fromVersionCode": "31642977924",
+        "md5": "90c9bafd9993db79508202df80a032d2",
+        "status": 200,
+        "uploaded": "2026-12-11",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/1ebf9a1c-7a7a-401a-90bf-c2c6ff628e0b/update-kara-diff-PS7685.4486N_4486_0031642977924-to-PS7713_user_5462_0035334215300.bin",
         "versionCode": "35334215300",
         "versionName": "Fire OS 7.7.1.3 (PS7713/5462)"
     },

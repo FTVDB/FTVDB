@@ -24,6 +24,14 @@
         "versionName": "Fire OS 7.5.6.4 (PS7564/4310)"
     },
     {
+        "md5": "9b51fe4a9b02e6efad296da66603336d",
+        "status": 200,
+        "uploaded": "2024-11-19",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2024/11/19/2c31bdb5-f190-4054-af53-610ac60a3916/update-kindle-athena-PS7565_user_4468_0031240320132.bin",
+        "versionCode": "31240320132",
+        "versionName": "Fire OS 7.5.6.5 (PS7565/4468)"
+    },
+    {
         "md5": "c7c34a2c741a84f522f03cad691c333a",
         "status": 200,
         "uploaded": "2025-03-13",

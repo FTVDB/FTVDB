@@ -151,5 +151,23 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/18/2c85d646-4bef-4cfa-913d-cd6c354a8277/update-almond-bt-diff-PS7715.5585N_5585_0035736899972-to-PS7718_user_5826_0036609376900.bin",
         "versionCode": "36609376900",
         "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
+    },
+    {
+        "fromVersionCode": "34394701188",
+        "md5": "368dbbba87d274402d3cd02eecc1678b",
+        "status": 200,
+        "uploaded": "2026-11-18",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/18/1ed287cc-1974-4ac8-95ec-38590cc9283c/update-almond-bt-diff-PS7708.5501N_5501_0034394701188-to-PS7718_user_5826_0036609376900.bin",
+        "versionCode": "36609376900",
+        "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
+    },
+    {
+        "fromVersionCode": "33052369540",
+        "md5": "7e12483423d2517f77aae58450b2b806",
+        "status": 200,
+        "uploaded": "2026-11-18",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/18/16bd6eb6-9f5e-4333-97ea-d799d113ead4/update-almond-bt-diff-PS7699.4898N_4898_0033052369540-to-PS7718_user_5826_0036609376900.bin",
+        "versionCode": "36609376900",
+        "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
     }
 ]

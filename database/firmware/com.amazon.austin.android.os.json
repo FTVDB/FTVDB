@@ -72,6 +72,22 @@
         "versionName": "Fire OS 5.3.6.8 (636558720)"
     },
     {
+        "md5": "2b7f75980b671a775b7171a5bf3df139",
+        "status": 200,
+        "uploaded": "2019-08-21",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/e573b421618ae876d1398b92e17d7f14/update-kindle-austin-55.6.3.6_user_636559820.bin",
+        "versionCode": "636559820",
+        "versionName": "Fire OS 5.3.6.8 (636559820)"
+    },
+    {
+        "md5": "f92904767c7d0f46faf7a6b414cef34b",
+        "status": 200,
+        "uploaded": "2019-11-12",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/477d997f39fff9db597b5c54a6bd6033/update-kindle-austin-55.6.3.6_user_636559920.bin",
+        "versionCode": "636559920",
+        "versionName": "Fire OS 5.3.6.8 (636559920)"
+    },
+    {
         "md5": "a13fc161e72239166c5e9df872570b1f",
         "status": 200,
         "uploaded": "2019-12-19",

@@ -200,6 +200,14 @@
         "versionName": "Fire OS 7.3.2.9 (PS7329/3856)"
     },
     {
+        "md5": "a3fe236a1179860905b28e25f9256a63",
+        "status": 200,
+        "uploaded": "2024-10-28",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2024/10/28/cdff59d7-a163-4d66-baf0-0d176bab0fcc/update-kindle-onyx-PS7331_user_4460_0031575862404.bin",
+        "versionCode": "31575862404",
+        "versionName": "Fire OS 7.3.3.1 (PS7331/4460)"
+    },
+    {
         "md5": "3d801044591263a02379f4e34f72787e",
         "status": 200,
         "uploaded": "2025-06-11",

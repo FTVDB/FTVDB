@@ -72,6 +72,14 @@
         "versionName": "Fire OS 7.3.1.7 (PS7317/1806)"
     },
     {
+        "md5": "773cefb62830209f0a4b9a999182c3b1",
+        "status": 200,
+        "uploaded": "2020-12-19",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/999c4d1496dab0a5b49d4e64e097dac5/update-kindle-mustang-PS7317_user_1810_0019227153028.bin",
+        "versionCode": "19227153028",
+        "versionName": "Fire OS 7.3.1.7 (PS7317/1810)"
+    },
+    {
         "md5": "cea938062b616ca7fa23c5ae7b4c2301",
         "status": 200,
         "uploaded": "2021-02-04",

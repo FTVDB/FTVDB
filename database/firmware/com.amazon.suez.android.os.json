@@ -192,6 +192,14 @@
         "versionName": "Fire OS 5.3.7.3 (659655920)"
     },
     {
+        "md5": "3fdc25e16ac6b2a74d0e27af187e4ef7",
+        "status": 200,
+        "uploaded": "2021-01-05",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/0edde94b133244efaad58e1f376d1d26/update-kindle-suez-40.6.5.9_user_659656820.bin",
+        "versionCode": "659656820",
+        "versionName": "Fire OS 5.3.7.3 (659656820)"
+    },
+    {
         "md5": "3393bfd5f5c7e25ff79a5c44f0173a38",
         "status": 200,
         "uploaded": "2021-07-21",

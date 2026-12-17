@@ -168,6 +168,14 @@
         "versionName": "Fire OS 7.3.3.0 (PS7330/4100)"
     },
     {
+        "md5": "f394a95d58b58beef49455a110ee9ca1",
+        "status": 200,
+        "uploaded": "2024-07-16",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2024/7/16/3c5c6943-b065-49ee-abc2-0193e3df5026/update-kindle-trona-PS7330_user_4104_0030099376260.bin",
+        "versionCode": "30099376260",
+        "versionName": "Fire OS 7.3.3.0 (PS7330/4104)"
+    },
+    {
         "md5": "853ea28227d52c08cf48554fb866023f",
         "status": 200,
         "uploaded": "2024-10-23",

@@ -70,10 +70,10 @@
         ]
     },
     "com.amazon.brioche.kepler.os": {
-        "category": "",
+        "category": "echo",
         "model": "AEOBO",
         "title": [
-            "Amazon AEOBO"
+            "Echo Time (2026)"
         ]
     },
     "com.amazon.brownie.android.os": {

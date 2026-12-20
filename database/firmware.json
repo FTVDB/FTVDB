@@ -69,6 +69,13 @@
             "Fire TV 4 - Series (2021)"
         ]
     },
+    "com.amazon.brioche.kepler.os": {
+        "category": "",
+        "model": "AEOBO",
+        "title": [
+            "Amazon AEOBO"
+        ]
+    },
     "com.amazon.brownie.android.os": {
         "category": "echo",
         "model": "AEOBN",

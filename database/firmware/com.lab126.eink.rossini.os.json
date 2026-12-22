@@ -270,5 +270,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/265bc1b8-5ceb-440c-8bcc-afe5217f1804/update-J20030001-bellatrix_rossini-002-fwo_4995990002.bin",
         "versionCode": "4995990002",
         "versionName": "5.20.3.0.1"
+    },
+    {
+        "md5": "c7ba1f60e46a86cc5e3fad675469384e",
+        "status": 200,
+        "uploaded": "2026-12-18",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/18/c6f48ef7-48ef-42c7-9cd4-503d2dea85a8/update-J20030002-bellatrix_rossini-001-fwo_5005920001.bin",
+        "versionCode": "5005920001",
+        "versionName": "5.20.3.0.2"
     }
 ]

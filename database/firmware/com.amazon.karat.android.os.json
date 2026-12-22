@@ -157,5 +157,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/17/e5d933aa-0838-4ec7-9940-a193a82961e0/update-kindle-karat-RS8186_user_3977_0033085688196.bin",
         "versionCode": "33085688196",
         "versionName": "Fire OS 8.1.8.6 (RS8186/3977)"
+    },
+    {
+        "md5": "8754bb3757bf192291767f902b22cf58",
+        "status": 200,
+        "uploaded": "2026-12-16",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/16/dfb5523f-19cc-49c0-8dd5-cdb6647b4ef6/update-kindle-karat-RS8187_user_4052_0033152816260.bin",
+        "versionCode": "33152816260",
+        "versionName": "Fire OS 8.1.8.7 (RS8187/4052)"
     }
 ]

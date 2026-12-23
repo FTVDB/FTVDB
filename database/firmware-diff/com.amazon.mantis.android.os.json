@@ -421,5 +421,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/867637fe-27e1-4641-afa9-6937ac2235e1/STASH_COLLISION_update-mantis-diff-NS6703_5183_0010235428740-to-NS6711_user_5920_0011644903556.bin",
         "versionCode": "11644903556",
         "versionName": "Fire OS 6.7.1.1 (NS6711/5920)"
+    },
+    {
+        "fromVersionCode": "11644900484",
+        "md5": "c1eb348211d194efdee95918f30863ce",
+        "status": 200,
+        "uploaded": "2026-12-20",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/20/5273a538-08f0-4159-b463-61f89da141c3/update-mantis-diff-NS6711_5908_0011644900484-to-NS6711_user_5921_0011644903812.bin",
+        "versionCode": "11644903812",
+        "versionName": "Fire OS 6.7.1.1 (NS6711/5921)"
     }
 ]

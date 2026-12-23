@@ -6,5 +6,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/13/c50202b5-d97d-4e8b-a56f-6e51124343c8/update-kindle-cheyne-ct-PS7718_user_5826_0036609376900.bin",
         "versionCode": "36609376900",
         "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
+    },
+    {
+        "md5": "ea864d6034ea4a64d16e6893f2ce3b02",
+        "status": 200,
+        "uploaded": "2026-12-19",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/19/c9e108ff-f3a7-49eb-8461-ab08cc96297f/update-kindle-cheyne-ct-PS7719_user_5896_0036877830276.bin",
+        "versionCode": "36877830276",
+        "versionName": "Fire OS 7.7.1.9 (PS7719/5896)"
     }
 ]

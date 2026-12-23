@@ -6,5 +6,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/4/b5dafa5f-3dfa-42bd-8509-d8f3fe549dab/amzn-image-swupdate-brioche.swu",
         "versionCode": "7102000025220",
         "versionName": "Vega OS 2.0 (Echo Ship 1575/252)"
+    },
+    {
+        "md5": "2d4eb82365f52e33819f05bcdb50d5f8",
+        "status": 200,
+        "uploaded": "2026-12-17",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/17/285c1cc0-fc7c-4306-ac79-88ac9a728b4b/amzn-image-swupdate-brioche.swu",
+        "versionCode": "7202000028220",
+        "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/282)"
     }
 ]

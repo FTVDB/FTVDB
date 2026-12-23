@@ -222,5 +222,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/078ca5fa-effa-47cd-8b54-9ed89828a9ee/update-J20030001-bellatrix3_pisco-002-fwo_4995940002.bin",
         "versionCode": "4995940002",
         "versionName": "5.20.3.0.1"
+    },
+    {
+        "md5": "1d4c0434e07936e60b5c2e6bd8f34c7a",
+        "status": 200,
+        "uploaded": "2026-12-18",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/18/37d9d5af-4d2f-4af5-a00a-b4f5ab5a01ba/update-J20030002-bellatrix3_pisco-001-fwo_5005930001.bin",
+        "versionCode": "5005930001",
+        "versionName": "5.20.3.0.2"
     }
 ]

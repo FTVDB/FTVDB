@@ -535,5 +535,13 @@
         "url": "",
         "versionCode": "426120010",
         "versionName": "26.12.0.5433"
+    },
+    {
+        "md5": "5bb77565fb1d1bac0e55063b92d7d5c0",
+        "status": 200,
+        "uploaded": "2026-12-22",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/22/cc53a1e3-50e0-4b21-83bc-7dff05b6abf8/1797946508850-signed_DMTVAndroid-firetv-prod-arm32-release_26.13.1.5596_hotfix.apk",
+        "versionCode": "426130110",
+        "versionName": "26.13.1.5596"
     }
 ]

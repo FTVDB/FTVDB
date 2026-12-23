@@ -230,5 +230,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/7a23b334-3d2e-4f3f-8857-5280673a4874/update-J20030001-bellatrix4_seabreeze-002-fwo_4995980002.bin",
         "versionCode": "4995980002",
         "versionName": "5.20.3.0.1"
+    },
+    {
+        "md5": "8e7c503f41e7534dae0273aed414ae4c",
+        "status": 200,
+        "uploaded": "2026-12-18",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/18/0ea47969-fec0-4d03-b676-799ab8fb5f3b/update-J20030002-bellatrix4_seabreeze-001-fwo_5005940001.bin",
+        "versionCode": "5005940001",
+        "versionName": "5.20.3.0.2"
     }
 ]

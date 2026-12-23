@@ -46,5 +46,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/35616325-396f-4a40-874d-a4549ae6df70/update-J20030001-platpo8_prosecco-002-fwo_4995950002.bin",
         "versionCode": "4995950002",
         "versionName": "5.20.3.0.1"
+    },
+    {
+        "md5": "34cd045b540073cf0dd1e043c27fec93",
+        "status": 200,
+        "uploaded": "2026-12-18",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/18/860607bc-ff3b-463c-9669-5f57c5e7f6e1/update-J20030002-platpo8_prosecco-001-fwo_5005890001.bin",
+        "versionCode": "5005890001",
+        "versionName": "5.20.3.0.2"
     }
 ]

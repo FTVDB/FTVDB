@@ -382,5 +382,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/4e0da090-56ec-4292-b089-f21b62f8d76a/update-J20030001-bellatrix3_barolo-002-fwo_4995930002.bin",
         "versionCode": "4995930002",
         "versionName": "5.20.3.0.1"
+    },
+    {
+        "md5": "d481fd46d7d736afb41474da2aab6c2d",
+        "status": 200,
+        "uploaded": "2026-12-18",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/18/b4ec37b6-913a-438b-80e6-bf37c2bd8b65/update-J20030002-bellatrix3_barolo-001-fwo_5005910001.bin",
+        "versionCode": "5005910001",
+        "versionName": "5.20.3.0.2"
     }
 ]

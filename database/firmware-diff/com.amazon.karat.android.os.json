@@ -259,5 +259,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/17/7272d915-71a9-4491-bbcd-5903a87be909/update-karat-diff-RS8145.3070N_3070_0028186508932-to-RS8186_user_3977_0033085688196.bin",
         "versionCode": "33085688196",
         "versionName": "Fire OS 8.1.8.6 (RS8186/3977)"
+    },
+    {
+        "fromVersionCode": "33018559108",
+        "md5": "9b8bc286a6540658eebe67f6079b95e7",
+        "status": 200,
+        "uploaded": "2026-12-21",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/21/2868009d-33db-4fef-8c3e-ed31b98ff941/update-karat-diff-RS8185.3898N_3898_0033018559108-to-RS8187_user_4055_0033152817028.bin",
+        "versionCode": "33152817028",
+        "versionName": "Fire OS 8.1.8.7 (RS8187/4055)"
     }
 ]

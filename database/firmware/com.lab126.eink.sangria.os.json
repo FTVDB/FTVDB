@@ -246,5 +246,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/11/36af01f9-85ac-4a9d-ab9d-9f41123b877b/update-J20030001-bellatrix4_sangria-002-fwo_4995960002.bin",
         "versionCode": "4995960002",
         "versionName": "5.20.3.0.1"
+    },
+    {
+        "md5": "d5b67c7a3407206ca2ec953931f90737",
+        "status": 200,
+        "uploaded": "2026-12-18",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/18/dae951e8-abb8-43a9-b009-ad15fa559243/update-J20030002-bellatrix4_sangria-001-fwo_5005880001.bin",
+        "versionCode": "5005880001",
+        "versionName": "5.20.3.0.2"
     }
 ]

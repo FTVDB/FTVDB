@@ -70,5 +70,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/21/53ba018a-7d5b-4a1f-a8ea-799ed8e016c9/update-cheyne-ct-diff-PS7718.5826N_5826_0036609376900-to-PS7719_user_5896_0036877830276.bin",
         "versionCode": "36877830276",
         "versionName": "Fire OS 7.7.1.9 (PS7719/5896)"
+    },
+    {
+        "fromVersionCode": "36408029828",
+        "md5": "3a54c582275d72ab263461a4311398bf",
+        "status": 200,
+        "uploaded": "2026-12-21",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/21/9f2ffb2b-89a9-4eab-ba0a-67ff41a00285/update-cheyne-ct-diff-PS7717.5746N_5746_0036408029828-to-PS7719_user_5896_0036877830276.bin",
+        "versionCode": "36877830276",
+        "versionName": "Fire OS 7.7.1.9 (PS7719/5896)"
     }
 ]

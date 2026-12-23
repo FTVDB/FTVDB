@@ -625,5 +625,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/13/c4ebd5c9-1313-4553-a45c-e1f5ddfc1441/update-gazelle-diff-PS7646.3550N_3550_0028085968516-to-PS7718_user_5826_0036609376900.bin",
         "versionCode": "36609376900",
         "versionName": "Fire OS 7.7.1.8 (PS7718/5826)"
+    },
+    {
+        "fromVersionCode": "36408029828",
+        "md5": "0e1eb7b9dc8779632e0513951e3efd13",
+        "status": 200,
+        "uploaded": "2026-12-21",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/21/52dc9b4c-93ef-468a-bf5b-1cf969995b02/update-gazelle-diff-PS7717.5746N_5746_0036408029828-to-PS7719_user_5896_0036877830276.bin",
+        "versionCode": "36877830276",
+        "versionName": "Fire OS 7.7.1.9 (PS7719/5896)"
     }
 ]

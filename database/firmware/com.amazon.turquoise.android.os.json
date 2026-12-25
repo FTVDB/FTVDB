@@ -6,5 +6,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/9/12/790717b0-3559-4d4b-b4e9-63c0abcddb5e/update-kindle-turquoise-SL16SHIP2003_user_1344_0030601986180.bin",
         "versionCode": "30601986180",
         "versionName": "Alexa Tablet UI 16.1.0 (SL16SHIP2003.1344N)"
+    },
+    {
+        "md5": "26cd60281d5f02fc5509c2034f7c013f",
+        "status": 200,
+        "uploaded": "2026-11-06",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/6/961a21c7-e444-4507-813d-b64fd004e54a/update-kindle-turquoise-SL16SHIP2006_user_1616_0030836936836.bin",
+        "versionCode": "30836936836",
+        "versionName": "Alexa Tablet UI 16.1.20 (SL16SHIP2006.1616N)"
     }
 ]

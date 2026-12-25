@@ -6,5 +6,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/9/12/86d0a7e5-1de3-4a26-a4d5-1c3bfc205880/update-kindle-roselite-SL16SHIP2003_user_1344_0030601986180.bin",
         "versionCode": "30601986180",
         "versionName": "Alexa Tablet UI 16.1.10 (SL16SHIP2003.1344N)"
+    },
+    {
+        "md5": "7b3ca17430ae582ee138077fce7194da",
+        "status": 200,
+        "uploaded": "2026-12-04",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/4/54192cd3-ea0d-4781-a74f-4bb9a910fec5/update-kindle-roselite-SL16SHIP2006_user_1624_0030836938884.bin",
+        "versionCode": "30836938884",
+        "versionName": "Alexa Tablet UI 16.1.20 (SL16SHIP2006.1624N)"
     }
 ]

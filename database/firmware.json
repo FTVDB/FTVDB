@@ -294,10 +294,10 @@
         ]
     },
     "com.amazon.juliana.android.os": {
-        "category": "",
-        "model": "",
+        "category": "firetv",
+        "model": "AFTJULI1",
         "title": [
-            "com.amazon.juliana.android.os"
+            "Fire TV JVC - 4K with Freeview Play (2021)"
         ]
     },
     "com.amazon.kara.android.os": {

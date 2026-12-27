@@ -1,0 +1,20 @@
+[
+    {
+        "md5": "13796d94423106d049781c652e032945",
+        "optout": 1,
+        "status": 200,
+        "uploaded": "2026-01-08",
+        "url": "",
+        "versionCode": "30501842052",
+        "versionName": "Fire OS 8.1.6.0 (RS8160/3372)"
+    },
+    {
+        "md5": "0fc0b8ec08f0df4b3ae52353917eee08",
+        "optout": 1,
+        "status": 200,
+        "uploaded": "2026-11-17",
+        "url": "",
+        "versionCode": "33085687940",
+        "versionName": "Fire OS 8.1.8.6 (RS8186/3976)"
+    }
+]

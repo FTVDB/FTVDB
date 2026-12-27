@@ -258,6 +258,13 @@
             "Fire TV TCL - S4/S5/Q5/Q6 Series 4K (2024)"
         ]
     },
+    "com.amazon.ginzaeu.android.os": {
+        "category": "",
+        "model": "",
+        "title": [
+            "com.amazon.ginzaeu.android.os"
+        ]
+    },
     "com.amazon.giza.android.os": {
         "category": "firetablet",
         "model": "KFGIWI",

@@ -16,5 +16,14 @@
         "url": "",
         "versionCode": "33018558596",
         "versionName": "Fire OS 8.1.8.5 (RS8185/3896)"
+    },
+    {
+        "md5": "475a052372f2937eb174a4f35d5a21d9",
+        "optout": 1,
+        "status": 200,
+        "uploaded": "2026-12-03",
+        "url": "",
+        "versionCode": "33018560132",
+        "versionName": "Fire OS 8.1.8.5 (RS8185/3902)"
     }
 ]

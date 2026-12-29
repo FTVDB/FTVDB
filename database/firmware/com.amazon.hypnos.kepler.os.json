@@ -54,5 +54,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/4/dfb8d41a-d584-4c5a-b282-79e4cd062b26/amzn-image-swupdate-hypnos.swu",
         "versionCode": "7202000025420",
         "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/254)"
+    },
+    {
+        "md5": "2440e4ee25a20745333b5e6f8848a3b3",
+        "status": 200,
+        "uploaded": "2026-12-25",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/25/154b914f-21b2-46f8-808d-d92b838657eb/amzn-image-swupdate-hypnos.swu",
+        "versionCode": "7202000030620",
+        "versionName": "Vega OS 2.0 (Echo Ship 1575 hf/306)"
     }
 ]

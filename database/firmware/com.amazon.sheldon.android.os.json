@@ -262,5 +262,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/17/b10f32b3-a3b5-4b4e-8b78-1495d7f2ff8b/update-kindle-sheldon-PS7718_user_5828_0036609377412.bin",
         "versionCode": "36609377412",
         "versionName": "Fire OS 7.7.1.8 (PS7718/5828)"
+    },
+    {
+        "md5": "92c57f0f3dfd3b1a47b63bbfedefe9f0",
+        "status": 200,
+        "uploaded": "2026-12-20",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/20/eb30ab19-06df-426a-a27d-3813484b80ad/update-kindle-sheldon-PS7719_user_5896_0036877830276.bin",
+        "versionCode": "36877830276",
+        "versionName": "Fire OS 7.7.1.9 (PS7719/5896)"
     }
 ]

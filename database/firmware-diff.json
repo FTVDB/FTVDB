@@ -125,6 +125,13 @@
             "Fire HD 8 - 6th Gen (2016)"
         ]
     },
+    "com.amazon.greta.android.os": {
+        "category": "",
+        "model": "",
+        "title": [
+            "com.amazon.greta.android.os"
+        ]
+    },
     "com.amazon.hailey.android.os": {
         "category": "firetv",
         "model": "AFTHA001",

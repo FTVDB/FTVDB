@@ -1,0 +1,20 @@
+[
+    {
+        "fromVersionCode": "25938402180",
+        "md5": "751b87ee4aeff75e49a339874d772a31",
+        "status": 200,
+        "uploaded": "2023-05-30",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/1d9dd603f5768460fe60a4cac4cd053a/update-greta-diff-PS7614.3227N_3227_0025938402180-to-PS7646_user_3550_0028085968516.bin",
+        "versionCode": "28085968516",
+        "versionName": "Fire OS 7.6.4.6 (PS7646/3550)"
+    },
+    {
+        "fromVersionCode": "28488623748",
+        "md5": "63bddb2e0ff3f2c7e5acda40ac70be3d",
+        "status": 200,
+        "uploaded": "2024-06-11",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2024/6/11/dc1c1e28-8f5e-4b57-bc91-6853bcc773ba/update-greta-diff-PS7652.3558N_3558_0028488623748-to-PS7673_user_4183_0030367831940.bin",
+        "versionCode": "30367831940",
+        "versionName": "Fire OS 7.6.7.3 (PS7673/4183)"
+    }
+]

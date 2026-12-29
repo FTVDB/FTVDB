@@ -7,5 +7,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/26/a235a414-3e74-454f-9c7f-1463bff180d1/update-ginza-hb-diff-RS8139.3009N_3009_0027582513540-to-RS8186_user_3975_0033085687684.bin",
         "versionCode": "33085687684",
         "versionName": "Fire OS 8.1.8.6 (RS8186/3975)"
+    },
+    {
+        "fromVersionCode": "33085687684",
+        "md5": "7d4195887bb4052576bef9c8c43058b3",
+        "status": 200,
+        "uploaded": "2026-12-21",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/21/bc1d247a-0a2f-42d5-9672-65454145b05c/update-ginza-dt-diff-RS8186.3975N_3975_0033085687684-to-RS8187_user_4055_0033152817028.bin",
+        "versionCode": "33152817028",
+        "versionName": "Fire OS 8.1.8.7 (RS8187/4055)"
     }
 ]

@@ -1,10 +1,26 @@
 [
     {
+        "md5": "08611a58222617fd3d98f259dfd7bf3e",
+        "status": 200,
+        "uploaded": "2023-05-23",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2e37535c27cbac14dcfaa7333b28dd4d/update-kindle-greta-PS7646_user_3550_0028085968516.bin",
+        "versionCode": "28085968516",
+        "versionName": "Fire OS 7.6.4.6 (PS7646/3550)"
+    },
+    {
         "md5": "f0f4d80968bc6a77141f3c5c386df004",
         "status": 200,
         "uploaded": "2023-08-07",
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/fbfc4222825af662f0cb97261568dd69/update-kindle-greta-PS7652_user_3558_0028488623748.bin",
         "versionCode": "28488623748",
         "versionName": "Fire OS 7.6.5.2 (PS7652/3558)"
+    },
+    {
+        "md5": "ce672275c96f5ba9602e8f5ad7bcceea",
+        "status": 200,
+        "uploaded": "2024-05-20",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2024/5/20/481f149a-a74a-4f6d-bfc5-2d8ba605fd42/update-kindle-greta-PS7673_user_4183_0030367831940.bin",
+        "versionCode": "30367831940",
+        "versionName": "Fire OS 7.6.7.3 (PS7673/4183)"
     }
 ]

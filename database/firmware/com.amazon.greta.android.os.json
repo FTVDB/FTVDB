@@ -22,5 +22,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2024/5/20/481f149a-a74a-4f6d-bfc5-2d8ba605fd42/update-kindle-greta-PS7673_user_4183_0030367831940.bin",
         "versionCode": "30367831940",
         "versionName": "Fire OS 7.6.7.3 (PS7673/4183)"
+    },
+    {
+        "md5": "9d418aed0d64d40623ead6936537dda6",
+        "status": 200,
+        "uploaded": "2024-11-12",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2024/11/12/9f751913-96d7-4307-a583-d06c2ab1642b/update-kindle-greta-PS7685_user_4487_0031642978180.bin",
+        "versionCode": "31642978180",
+        "versionName": "Fire OS 7.6.8.5 (PS7685/4487)"
     }
 ]

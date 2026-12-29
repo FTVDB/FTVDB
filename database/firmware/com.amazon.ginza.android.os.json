@@ -14,5 +14,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/13/69943634-dd8b-4ba0-9793-5f3653e95d32/update-kindle-ginza-dt-RS8186_user_3975_0033085687684.bin",
         "versionCode": "33085687684",
         "versionName": "Fire OS 8.1.8.6 (RS8186/3975)"
+    },
+    {
+        "md5": "3f652cbef95689f8cc31ddba9e2ba94f",
+        "status": 200,
+        "uploaded": "2026-12-21",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/21/4d1816cd-af5e-42e5-8a6c-b9b340a4584d/update-kindle-ginza-dt-RS8187_user_4055_0033152817028.bin",
+        "versionCode": "33152817028",
+        "versionName": "Fire OS 8.1.8.7 (RS8187/4055)"
     }
 ]

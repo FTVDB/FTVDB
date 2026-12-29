@@ -9,6 +9,15 @@
         "versionName": "Fire OS 7.6.4.6 (PS7646/3550)"
     },
     {
+        "fromVersionCode": "28085968516",
+        "md5": "33b39a8c29abcbb4d9d8c51e807461aa",
+        "status": 200,
+        "uploaded": "2023-09-06",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/94e6ea9f1d52321cb7f296e9cd7d27cf/update-greta-diff-PS7646.3550N_3550_0028085968516-to-PS7652_user_3558_0028488623748.bin",
+        "versionCode": "28488623748",
+        "versionName": "Fire OS 7.6.5.2 (PS7652/3558)"
+    },
+    {
         "fromVersionCode": "28488623748",
         "md5": "63bddb2e0ff3f2c7e5acda40ac70be3d",
         "status": 200,
@@ -16,5 +25,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2024/6/11/dc1c1e28-8f5e-4b57-bc91-6853bcc773ba/update-greta-diff-PS7652.3558N_3558_0028488623748-to-PS7673_user_4183_0030367831940.bin",
         "versionCode": "30367831940",
         "versionName": "Fire OS 7.6.7.3 (PS7673/4183)"
+    },
+    {
+        "fromVersionCode": "30367831940",
+        "md5": "6ed07816f919b098b19e4307b2191c9f",
+        "status": 200,
+        "uploaded": "2025-02-11",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2025/2/11/0dc93001-83da-4717-b31f-58e65752b455/update-greta-diff-PS7673.4183N_4183_0030367831940-to-PS7685_user_4487_0031642978180.bin",
+        "versionCode": "31642978180",
+        "versionName": "Fire OS 7.6.8.5 (PS7685/4487)"
     }
 ]

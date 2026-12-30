@@ -718,5 +718,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/4/b0707cf2-6882-4950-8dad-2494362f8118/1796374360385-signed_slate_fire_tv_v156_4_1_arm.apk",
         "versionCode": "1564501010",
         "versionName": "156.4.1.0.8078.114.30"
+    },
+    {
+        "md5": "2741d81d252f6a183e08300368174cc6",
+        "status": 200,
+        "uploaded": "2026-12-21",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/21/eae6b559-f11f-4259-8220-0442993e9211/1797846756759-signed_slate_echo_v138_23_1_arm.apk",
+        "versionCode": "1413001040",
+        "versionName": "138.23.1.0.7204.244.40"
     }
 ]

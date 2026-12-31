@@ -349,5 +349,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/10/7130e8c8-fb9c-4e6b-a5a8-5e1625801d82/1794347434274-arm32_v3_signed-awv-amazon-webview-v138-7204-rz000-620356-0cbe9cf-arm32.apk",
         "versionCode": "62035632",
         "versionName": "138.amazon-webview-v138-7204-rz000.7204.244.251"
+    },
+    {
+        "md5": "8cb1e0c43302fdadfaadb17f3ba70b9b",
+        "status": 200,
+        "uploaded": "2026-12-21",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/21/35d0440e-dd9d-471a-9fcb-dd6e4f24f1e8/1797895440373-05-v3_signed-awv-amazon-webview-v138-7204-rz000-620362-3c2141e-arm32.apk",
+        "versionCode": "62036232",
+        "versionName": "138.amazon-webview-v138-7204-rz000.7204.244.253"
     }
 ]

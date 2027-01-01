@@ -30,5 +30,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/25/d689caf1-194f-4d96-a643-30530a2e5a50/update-kindle-pablo-NS65751_user_8888_0013759592580.bin",
         "versionCode": "13759592580",
         "versionName": "Fire OS 6575.1 (NS65751/8888)"
+    },
+    {
+        "md5": "d0474a8927e5a5c681a87bc8ab45dad7",
+        "status": 200,
+        "uploaded": "2026-12-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/29/46c60fdb-f172-4174-9e33-55e33a77a4b0/update-kindle-pablo-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]

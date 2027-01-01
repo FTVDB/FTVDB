@@ -182,5 +182,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/25/c5de0256-c03b-4cdd-a570-e4baeae20a42/update-kindle-cupcake-NS65751_user_8888_0013759592580.bin",
         "versionCode": "13759592580",
         "versionName": "Fire OS 6575.1 (NS65751/8888)"
+    },
+    {
+        "md5": "28e032e82788cc88a9ce9c06a97ba7f6",
+        "status": 200,
+        "uploaded": "2026-12-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/29/b3356cbb-7449-4232-9877-c71634e2b932/update-kindle-cupcake-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]

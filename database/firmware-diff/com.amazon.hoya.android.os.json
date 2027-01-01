@@ -97,5 +97,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/760a1541-1d83-4f10-b239-70bfffd030c9/update-hoya_ftv-diff-PS75741.7080N_7080_0036274153604-to-PS75751_user_7860_0037146768516.bin",
         "versionCode": "37146768516",
         "versionName": "Fire OS 7575.1 (PS75751/7860)"
+    },
+    {
+        "fromVersionCode": "36274154116",
+        "md5": "8809d1013deea8210ef2caf2ea5eeb30",
+        "status": 200,
+        "uploaded": "2026-12-30",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/30/1ccf256a-a87e-4feb-82a6-def4caa34788/update-hoya_ftv-diff-PS75741.7082N_7082_0036274154116-to-PS75751_user_7874_0037146772100.bin",
+        "versionCode": "37146772100",
+        "versionName": "Fire OS 7575.1 (PS75751/7874)"
     }
 ]

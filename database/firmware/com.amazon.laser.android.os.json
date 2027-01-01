@@ -46,5 +46,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/25/f4abf160-5e6e-4e29-bb4d-c4018286262e/update-kindle-laser_mt8512-NS65751_user_8888_0013759592580.bin",
         "versionCode": "13759592580",
         "versionName": "Fire OS 6575.1 (NS65751/8888)"
+    },
+    {
+        "md5": "75d0ddfc3ff348ef7e7c2c60d5e8578c",
+        "status": 200,
+        "uploaded": "2026-12-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/29/4f2d1776-fa20-4cd5-ad73-8f0a6bd2f987/update-kindle-laser_mt8512-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]

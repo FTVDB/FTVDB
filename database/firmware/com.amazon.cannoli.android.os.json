@@ -62,5 +62,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/25/e8d87203-3d83-46c2-87da-630903babfb4/update-kindle-cannoli-NS65751_user_8888_0013759592580.bin",
         "versionCode": "13759592580",
         "versionName": "Fire OS 6575.1 (NS65751/8888)"
+    },
+    {
+        "md5": "06c2d2d993f58e88396d4e1f9c107abd",
+        "status": 200,
+        "uploaded": "2026-12-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/29/a58a84b1-ffd4-4152-ae1f-dfa77ab7cb25/update-kindle-cannoli-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]

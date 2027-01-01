@@ -160,5 +160,14 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/a56d0725-92ff-4e09-9f16-f1cd72ddbf32/update-cronos-diff-NS6572_6451_0012718781316-to-NS65751_user_8892_0013759593604.bin",
         "versionCode": "13759593604",
         "versionName": "Fire OS 6575.1 (NS65751/8892)"
+    },
+    {
+        "fromVersionCode": "13222532996",
+        "md5": "b3f26614fee496f3bc5f124d5d67f5db",
+        "status": 200,
+        "uploaded": "2026-12-30",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/30/fedddec5-1f3a-4f9e-b280-4fa5f203e4aa/update-cronos-diff-NS65741_8151_0013222532996-to-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]

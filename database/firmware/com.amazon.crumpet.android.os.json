@@ -150,5 +150,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/25/f5aa7c74-980d-45e5-9df5-4c65eed64f57/update-kindle-crumpet-NS65751_user_8888_0013759592580.bin",
         "versionCode": "13759592580",
         "versionName": "Fire OS 6575.1 (NS65751/8888)"
+    },
+    {
+        "md5": "8cd953e1cf7ef9bcb063f196a739cce3",
+        "status": 200,
+        "uploaded": "2026-12-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/29/bb1a645b-ec8f-4a1c-8bbf-5e969e4af802/update-kindle-crumpet-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]

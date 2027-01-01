@@ -22,5 +22,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/25/3228223f-36ee-4109-9c14-26c2fdd7332b/update-kindle-lidar-NS65751_user_8888_0013759592580.bin",
         "versionCode": "13759592580",
         "versionName": "Fire OS 6575.1 (NS65751/8888)"
+    },
+    {
+        "md5": "ed8a8670b59c7e3da278837d783b23b1",
+        "status": 200,
+        "uploaded": "2026-12-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/29/effb9d71-7108-4df2-8e6d-c21b61761619/update-kindle-lidar-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]

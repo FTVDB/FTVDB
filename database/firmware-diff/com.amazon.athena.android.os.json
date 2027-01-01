@@ -205,5 +205,23 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/4290ba9b-332a-404b-8f69-400403d9a1b4/update-athena-diff-PS7571.5162N_5162_0033857743492-to-PS75751_user_7860_0037146768516.bin",
         "versionCode": "37146768516",
         "versionName": "Fire OS 7575.1 (PS75751/7860)"
+    },
+    {
+        "fromVersionCode": "36811211140",
+        "md5": "436a568d914b3a643f7fe9b80a030bf6",
+        "status": 200,
+        "uploaded": "2026-12-30",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/30/ff5e5cf8-59fb-4e86-9882-ece7c1e183ef/update-athena-diff-PS75751.7809N_7809_0036811211140-to-PS75751_user_7874_0037146772100.bin",
+        "versionCode": "37146772100",
+        "versionName": "Fire OS 7575.1 (PS75751/7874)"
+    },
+    {
+        "fromVersionCode": "36274154116",
+        "md5": "ae643b6d2d512c3ceb0e4fd867ef2a3b",
+        "status": 200,
+        "uploaded": "2026-12-30",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/30/9c9aa63d-4182-4c3e-a056-1dbadf93f2a7/update-athena-diff-PS75741.7082N_7082_0036274154116-to-PS75751_user_7874_0037146772100.bin",
+        "versionCode": "37146772100",
+        "versionName": "Fire OS 7575.1 (PS75751/7874)"
     }
 ]

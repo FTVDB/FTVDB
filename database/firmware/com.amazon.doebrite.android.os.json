@@ -46,5 +46,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/25/dbc8d0d8-62d4-4277-b15b-8d5d39220380/update-kindle-doebrite-NS65751_user_8888_0013759592580.bin",
         "versionCode": "13759592580",
         "versionName": "Fire OS 6575.1 (NS65751/8888)"
+    },
+    {
+        "md5": "baab5a8000269262f1d509a8f620d479",
+        "status": 200,
+        "uploaded": "2026-12-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/29/6a2c0a32-c833-4430-a63e-8fe16a057024/update-kindle-doebrite-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]

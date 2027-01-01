@@ -150,5 +150,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/7/5f31a6aa-3f46-4927-9859-92cdbe4675a2/update-kindle-cronos-NS65751_user_8892_0013759593604.bin",
         "versionCode": "13759593604",
         "versionName": "Fire OS 6575.1 (NS65751/8892)"
+    },
+    {
+        "md5": "a5b9ab8b642802b196205d56ea78c7ba",
+        "status": 200,
+        "uploaded": "2026-12-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/29/af2c776e-7050-4e10-8278-abe41d6aa23d/update-kindle-cronos-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]

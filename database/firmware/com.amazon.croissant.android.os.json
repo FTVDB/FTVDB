@@ -214,5 +214,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/25/aaad76b4-c04c-4cbc-b26b-022eb6b78e20/update-kindle-croissant-NS65751_user_8888_0013759592580.bin",
         "versionCode": "13759592580",
         "versionName": "Fire OS 6575.1 (NS65751/8888)"
+    },
+    {
+        "md5": "af7c4a186a4c7bcc9760c405894461a5",
+        "status": 200,
+        "uploaded": "2026-12-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/29/5bd73223-d807-447a-982e-ba10f2186954/update-kindle-croissant-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]

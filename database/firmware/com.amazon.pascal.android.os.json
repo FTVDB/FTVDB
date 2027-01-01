@@ -78,5 +78,13 @@
         "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/11/25/3fdba68f-0e11-4959-999d-9e17fcfa05e5/update-kindle-pascal-NS65751_user_8888_0013759592580.bin",
         "versionCode": "13759592580",
         "versionName": "Fire OS 6575.1 (NS65751/8888)"
+    },
+    {
+        "md5": "23efb1126343e75ca2bf884c7706ac46",
+        "status": 200,
+        "uploaded": "2026-12-29",
+        "url": "https://d1s31zyz7dcc2d.cloudfront.net/2026/12/29/19ef6fa9-0676-4293-986b-49465b9b6234/update-kindle-pascal-NS65751_user_8897_0013759594884.bin",
+        "versionCode": "13759594884",
+        "versionName": "Fire OS 6575.1 (NS65751/8897)"
     }
 ]
